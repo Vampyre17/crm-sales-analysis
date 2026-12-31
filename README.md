@@ -4,7 +4,7 @@ Personal project on a public practice dataset (8,800 sales opportunities).
 
 **Tools:** SQL (SQLite), Python (Pandas), Power BI
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Key findings
 1. Central won the most deals (1,629), but West earned more revenue (3.57M vs 3.35M).
